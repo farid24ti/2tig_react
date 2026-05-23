@@ -1,0 +1,5 @@
+[
+  { "id": "C001", "name": "Andi Saputra", "email": "andi@mail.com", "phone": "0811111111", "loyalty": "Gold" },
+  { "id": "C002", "name": "Budi Santoso", "email": "budi@mail.com", "phone": "0822222222", "loyalty": "Silver" },
+  { "id": "C003", "name": "Citra Dewi", "email": "citra@mail.com", "phone": "0833333333", "loyalty": "Bronze" }
+]
